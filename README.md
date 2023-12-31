@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@theaniketgiri](https://github.com/theaniketgiri) in [theaniketgiri/create-llm](https://github.com/theaniketgiri/create-llm).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # create-llm
 
 ```
